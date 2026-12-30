@@ -1,2 +1,57 @@
-# .github
-📖 Octopath Traveler II Save Editor — unofficial save editor for Octopath Traveler II (2023) on Windows PC. Break timing and job picks decide the fight. Includes God Mode, Max Level and Unlimited Currency with setup points and patch caveats.
+# 📖 Octopath Traveler II Save Editor
+
+`🎮 Octopath Traveler II` · `Save Editor` · `Windows PC`
+
+[![Download](https://img.shields.io/static/v1?label=&message=DOWNLOAD&color=8A765B&style=for-the-badge)](https://dwfile.my/octopath_traveler_ii_save_editor)
+
+Fields · Editing · Version notes
+
+---
+
+## 🔥 Overview
+
+Break timing and job picks decide the fight. **Octopath Traveler II Save Editor** is an unofficial third-party save editor for **Octopath Traveler II** on Windows PC and covers the fields players edit most: God Mode, Max Level, and Unlimited Currency. Not an official tool; no developer affiliation is claimed.
+
+## 📌 Status
+
+- **Tool type:** unofficial third-party, unverified
+- **Detection status:** not guaranteed, can change after a patch
+- **Before you start:** keep a save backup
+
+Entries target the current build; steps and limits follow the list. Nothing here is confirmed by the developer.
+
+## 🧩 Editable Fields
+
+- 🔹 **God Mode** — health stays full.
+- 🔹 **Max Level** — level jumps to cap.
+- 🔹 **Unlimited Currency** — wallet stays capped.
+- 🔹 **One-Hit Kill** — single hits finish enemies.
+
+## ⚙️ Editing A Save
+
+1. Duplicate the save slot you want to change.
+2. Open the copy in the editor and adjust only known fields.
+3. Save, close the game first, then replace the slot and reload.
+
+## 📋 Notes & Limits
+
+- 🔹 Version and offsets change after every patch.
+- 🔹 Edit a copy of the slot, never the only save.
+- 🔹 Keep a backup of the save before the first run.
+
+---
+
+## 📋 Compatibility & Information
+
+- **Game:** Octopath Traveler II
+- **Released:** 2023
+- **Genre:** JRPG
+- **Platform:** Windows PC (support unverified)
+- **Category:** Save Editor / Cheat Concept
+- **Release status:** Unverified
+- **Developer affiliation:** Unofficial third-party project
+- **Download:** Unverified third-party file
+
+---
+
+*Octopath Traveler II · Save Editor · Windows PC — unofficial third-party page.*
